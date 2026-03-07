@@ -1,4 +1,5 @@
 Customer Shopping Behaviour Analysis
+
 Project Overview
 
 This project analyzes customer shopping behavior using transactional retail data to uncover insights about purchasing patterns, product preferences, customer segments, and subscription behavior.
